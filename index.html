@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salzkrümel – Familiencafé Wiesbaden</title>
+  <meta name="description" content="Salzkrümel Familiencafé in Wiesbaden-Auringen: Café & Salzraum. Öffnungszeiten, Anfahrt und Reservierungen per E-Mail." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#start">Zum Inhalt springen</a>
+
+  <header class="nav" id="top">
+    <a href="#start" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" fill="#E9B872"/><circle cx="11" cy="13" r="2" fill="#8A4B2A"/><circle cx="21" cy="13" r="2" fill="#8A4B2A"/><path d="M10 20c2 2.5 10 2.5 12 0" stroke="#8A4B2A" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </span>
+      Salzkrümel
+    </a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="main-nav" aria-label="Hauptmenü">
+      <a href="#ueber">Café &amp; Salzraum</a>
+      <a href="#zeiten">Öffnungszeiten</a>
+      <a href="#reservieren">Reservieren</a>
+      <a href="#fragen">Fragen</a>
+      <a href="#aktuell">Aktuelles</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#reservieren" class="nav-cta">Tisch anfragen</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="start" class="hero">
+      <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+      <div class="hero-text">
+        <span class="badge">Familiencafé · Wiesbaden-Auringen</span>
+        <h1>Willkommen im <span>Salzkrümel</span></h1>
+        <p class="lead">Unser Familiencafé mit Salzraum in Wiesbaden-Auringen. Komm vorbei, fühl dich wohl und genieße Zeit mit deinen Liebsten.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#reservieren">Tisch anfragen</a>
+          <a class="btn ghost" href="#zeiten">Öffnungszeiten ansehen</a>
+        </div>
+        <p class="status-line" id="open-status" aria-live="polite">Öffnungsstatus wird geladen …</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="card card-a float">
+          <svg viewBox="0 0 120 120"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C278"/><stop offset="1" stop-color="#D9824B"/></linearGradient></defs><rect width="120" height="120" rx="28" fill="url(#g1)"/><g fill="#FFF3DF"><circle cx="60" cy="18" r="3"/><circle cx="44" cy="24" r="2.2"/><circle cx="78" cy="22" r="2.6"/><circle cx="60" cy="34" r="2"/><path d="M38 54h44v26a16 16 0 0 1-16 16h-12a16 16 0 0 1-16-16z"/><path d="M82 60h6a10 10 0 0 1 0 20h-6v-7h5a3 3 0 0 0 0-6h-5z"/></g></svg>
+        </div>
+        <div class="card card-b float">
+          <svg viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#FBEAD2"/><g fill="#E8927C"><rect x="22" y="30" width="34" height="18" rx="6"/><rect x="64" y="30" width="34" height="18" rx="6"/><rect x="22" y="54" width="34" height="18" rx="6"/><rect x="64" y="54" width="34" height="18" rx="6"/><rect x="22" y="78" width="34" height="16" rx="6"/><rect x="64" y="78" width="34" height="16" rx="6"/></g></svg>
+        </div>
+        <div class="card card-c float">
+          <svg viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#8FB89B"/><g stroke="#FFF8EC" stroke-width="6" stroke-linecap="round" fill="none"><path d="M40 70c8-8 18-8 26 0s18 8 26 0"/><circle cx="44" cy="44" r="6" fill="#FFF8EC" stroke="none"/><circle cx="76" cy="44" r="6" fill="#FFF8EC" stroke="none"/><path d="M46 88c8 4 20 4 28 0" stroke-width="5"/></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick" aria-label="Kurzinfo">
+      <div class="quick-item reveal">
+        <span class="ico" aria-hidden="true">📍</span>
+        <div><strong>Adresse</strong><span>Am Hinkelhaus 1, Wiesbaden-Auringen</span></div>
+      </div>
+      <div class="quick-item reveal">
+        <span class="ico" aria-hidden="true">🕒</span>
+        <div><strong>Heute</strong><span id="quick-today">–</span></div>
+      </div>
+      <div class="quick-item reveal">
+        <span class="ico" aria-hidden="true">✉️</span>
+        <div><strong>Reservierung</strong><span><a href="mailto:info@salzkruemel.de">info@salzkruemel.de</a></span></div>
+      </div>
+    </section>
+
+    <section id="ueber" class="section">
+      <div class="section-head reveal">
+        <h2>Café &amp; Salzraum</h2>
+        <p>Zwei Wohlfühlorte unter einem Dach – mitten in Wiesbaden-Auringen.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22h24v12a8 8 0 0 1-8 8h-8a8 8 0 0 1-8-8z"/><path d="M34 25h3a5 5 0 0 1 0 10h-3"/><path d="M17 15c0-3 2-3 2-6M24 15c0-3 2-3 2-6M31 15c0-3 2-3 2-6"/></svg>
+          </div>
+          <h3>Familiencafé</h3>
+          <p>Ein gemütlicher Treffpunkt für Familien. Setz dich hin, trink einen Kaffee und genieße die Zeit mit deinen Kindern.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="12" height="8" rx="2"/><rect x="28" y="10" width="12" height="8" rx="2"/><rect x="8" y="22" width="12" height="8" rx="2"/><rect x="28" y="22" width="12" height="8" rx="2"/><rect x="8" y="34" width="12" height="8" rx="2"/><rect x="28" y="34" width="12" height="8" rx="2"/></svg>
+          </div>
+          <h3>Salzraum</h3>
+          <p>Unser Salzraum lädt zum Durchatmen und Entspannen ein – ein ruhiger Ort für kleine und große Gäste.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="zeiten" class="section alt">
+      <div class="section-head reveal">
+        <h2>Öffnungszeiten</h2>
+        <p id="clock-line">Wir freuen uns auf deinen Besuch.</p>
+      </div>
+      <div class="hours-card reveal">
+        <table class="hours">
+          <caption class="sr-only">Öffnungszeiten der Woche</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Montag</th><td class="closed">Geschlossen</td></tr>
+            <tr data-day="2"><th scope="row">Dienstag</th><td>9:00 – 12:30 &nbsp;|&nbsp; 14:30 – 18:00</td></tr>
+            <tr data-day="3"><th scope="row">Mittwoch</th><td>9:00 – 12:30 &nbsp;|&nbsp; 14:30 – 18:00</td></tr>
+            <tr data-day="4"><th scope="row">Donnerstag</th><td>9:00 – 12:30 &nbsp;|&nbsp; 14:30 – 18:00</td></tr>
+            <tr data-day="5"><th scope="row">Freitag</th><td>9:00 – 12:30 &nbsp;|&nbsp; 14:30 – 18:00</td></tr>
+            <tr data-day="6"><th scope="row">Samstag</th><td>10:00 – 17:00</td></tr>
+            <tr data-day="0"><th scope="row">Sonntag</th><td>10:00 – 17:00</td></tr>
+          </tbody>
+        </table>
+        <p class="hours-note" id="hours-note"></p>
+      </div>
+    </section>
+
+    <section id="reservieren" class="section">
+      <div class="section-head reveal">
+        <h2>Tisch anfragen</h2>
+        <p>Wähle Tag, Uhrzeit und Gäste. Wir öffnen dann eine fertige E-Mail an uns.</p>
+      </div>
+      <div class="reserve-grid">
+        <form class="reserve-form reveal" id="reserve-form" novalidate>
+          <div class="field">
+            <label for="r-day">Tag</label>
+            <select id="r-day" name="day"></select>
+            <p class="hint" id="day-hint"></p>
+          </div>
+          <div class="field">
+            <label for="r-time">Uhrzeit</label>
+            <select id="r-time" name="time"></select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="r-adults">Erwachsene</label>
+              <div class="stepper">
+                <button type="button" class="step" data-target="r-adults" data-dir="-1" aria-label="Weniger Erwachsene">−</button>
+                <input id="r-adults" name="adults" type="number" min="1" max="12" value="2" inputmode="numeric" />
+                <button type="button" class="step" data-target="r-adults" data-dir="1" aria-label="Mehr Erwachsene">+</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="r-kids">Kinder</label>
+              <div class="stepper">
+                <button type="button" class="step" data-target="r-kids" data-dir="-1" aria-label="Weniger Kinder">−</button>
+                <input id="r-kids" name="kids" type="number" min="0" max="12" value="1" inputmode="numeric" />
+                <button type="button" class="step" data-target="r-kids" data-dir="1" aria-label="Mehr Kinder">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="r-name">Name</label>
+            <input id="r-name" name="name" type="text" placeholder="Dein Name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="r-note">Nachricht <span class="opt">(optional)</span></label>
+            <textarea id="r-note" name="note" rows="3" placeholder="z. B. Kinderwagen, Geburtstag, Salzraum-Wunsch …"></textarea>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary full">E-Mail mit Anfrage öffnen</button>
+          <p class="hint center">Die Anfrage ist erst mit dem Absenden deiner E-Mail verbindlich.</p>
+        </form>
+
+        <aside class="reserve-preview reveal" aria-live="polite">
+          <h3>Deine Anfrage</h3>
+          <div class="ticket">
+            <div class="ticket-row"><span>Tag</span><strong id="pv-day">–</strong></div>
+            <div class="ticket-row"><span>Uhrzeit</span><strong id="pv-time">–</strong></div>
+            <div class="ticket-row"><span>Gäste</span><strong id="pv-guests">–</strong></div>
+            <div class="ticket-row"><span>Name</span><strong id="pv-name">–</strong></div>
+            <div class="ticket-row"><span>E-Mail an</span><strong>info@salzkruemel.de</strong></div>
+          </div>
+          <p class="hint">Kein Formular-Versand an einen Server. Dein E-Mail-Programm öffnet sich mit allen Angaben.</p>
+          <a class="btn ghost full" href="mailto:info@salzkruemel.de">Oder direkt schreiben</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="fragen" class="section alt">
+      <div class="section-head reveal">
+        <h2>Häufige Fragen</h2>
+        <p>Kurz und knapp.</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>Wie kann ich einen Tisch reservieren?</summary>
+          <p>Schreib uns eine E-Mail an <a href="mailto:info@salzkruemel.de">info@salzkruemel.de</a>. Oben auf der Seite kannst du Tag, Uhrzeit und Gästezahl wählen. Dann öffnet sich eine fertige E-Mail.</p>
+        </details>
+        <details>
+          <summary>Wann habt ihr geöffnet?</summary>
+          <p>Dienstag bis Freitag von 9:00 bis 12:30 Uhr und von 14:30 bis 18:00 Uhr. Samstag und Sonntag von 10:00 bis 17:00 Uhr. Montag ist geschlossen.</p>
+        </details>
+        <details>
+          <summary>Was ist das Salzkrümel?</summary>
+          <p>Das Salzkrümel ist ein Familiencafé mit Salzraum in Wiesbaden-Auringen. Du findest uns in der Am Hinkelhaus 1.</p>
+        </details>
+        <details>
+          <summary>Wo finde ich euch?</summary>
+          <p>In Wiesbaden-Auringen, Am Hinkelhaus 1. <a href="https://www.google.com/maps/search/?api=1&amp;query=Am+Hinkelhaus+1%2C+Wiesbaden" target="_blank" rel="noopener">Route in Google Maps öffnen</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="aktuell" class="section alt">
+      <div class="section-head reveal">
+        <h2>Aktuelles von Instagram</h2>
+        <p>Einblicke, Angebote und Neuigkeiten aus dem Salzkrümel.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true" style="font-size:1.5rem">☕</div>
+          <h3>Krabbelcafé</h3>
+          <p>Jeden Dienstag von 9:30 bis 11:30 Uhr. Spielen, Frühstücken, Kennenlernen. Kein Eintritt, ohne Anmeldung – einfach vorbeikommen.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true" style="font-size:1.5rem">🍽️</div>
+          <h3>Frühstück</h3>
+          <p>Gemütlich frühstücken bei Salzkrümel: mediterranes, veganes und Krümel-Frühstück.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true" style="font-size:1.5rem">🌿</div>
+          <h3>Salzraum buchen</h3>
+          <p>Die Online-Buchung wird vorbereitet. Bis dahin reservierst du per Instagram-Nachricht oder E-Mail.</p>
+        </article>
+      </div>
+      <p class="hint center" style="margin-top:22px">
+        <a class="btn primary" href="https://www.instagram.com/salzkruemel/" target="_blank" rel="noopener">Instagram-Profil öffnen (@salzkruemel)</a>
+      </p>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="section-head reveal">
+        <h2>Fragen &amp; Reservierungen</h2>
+        <p>Schreib uns – wir melden uns bei dir.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>Kontakt</h3>
+          <ul class="contact-list">
+            <li>
+              <span class="ico" aria-hidden="true">✉️</span>
+              <div>
+                <span class="label">E-Mail</span>
+                <a href="mailto:info@salzkruemel.de">info@salzkruemel.de</a>
+              </div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">📷</span>
+              <div>
+                <span class="label">Instagram</span>
+                <a href="https://www.instagram.com/salzkruemel/" target="_blank" rel="noopener">@salzkruemel</a>
+              </div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">📍</span>
+              <div>
+                <span class="label">Adresse</span>
+                <span>Am Hinkelhaus 1<br />Wiesbaden-Auringen</span>
+              </div>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true">🕒</span>
+              <div>
+                <span class="label">Öffnungszeiten</span>
+                <span>Di–Fr: 9:00–12:30 | 14:30–18:00<br />Sa–So: 10:00–17:00</span>
+              </div>
+            </li>
+          </ul>
+          <a class="btn primary full" href="mailto:info@salzkruemel.de?subject=Reservierungsanfrage%20Salzkr%C3%BCmel">Reservierung per E-Mail anfragen</a>
+          <a class="btn ghost full" href="https://www.instagram.com/salzkruemel/" target="_blank" rel="noopener">Instagram: @salzkruemel</a>
+          <a class="btn ghost full" href="https://www.google.com/maps/search/?api=1&amp;query=Am+Hinkelhaus+1%2C+Wiesbaden" target="_blank" rel="noopener">Route in Google Maps öffnen</a>
+        </div>
+        <div class="map-card reveal">
+          <iframe
+            title="Karte: Salzkrümel, Am Hinkelhaus 1, Wiesbaden"
+            src="https://maps.google.com/maps?q=Am%20Hinkelhaus%201%2C%20Wiesbaden&amp;z=15&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Salzkrümel</strong> · Familiencafé · Café &amp; Salzraum
+    </div>
+    <div>Am Hinkelhaus 1, Wiesbaden-Auringen · <a href="mailto:info@salzkruemel.de">info@salzkruemel.de</a> · <a href="https://www.instagram.com/salzkruemel/" target="_blank" rel="noopener">Instagram</a></div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Nach oben" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
